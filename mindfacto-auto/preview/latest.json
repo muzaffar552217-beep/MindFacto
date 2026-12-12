@@ -1,0 +1,88 @@
+{
+ "title": "Lemon Salt Kitchen Sink Cleaning Hack",
+ "voice_engine": "edge-tts (hi-IN-MadhurNeural)",
+ "footage": "Pixabay",
+ "scenes": [
+  {
+   "i": 0,
+   "dur": 2.36,
+   "narration": "गंदा किचन सिंक साफ करें आसानी से!",
+   "caption_en": "Clean dirty kitchen sink easily!",
+   "query": "kitchen sink",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 1,
+   "dur": 1.95,
+   "narration": "नींबू और नमक का जादू देखिए।",
+   "caption_en": "See magic of lemon and salt.",
+   "query": "lemon cut in half",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 2,
+   "dur": 2.19,
+   "narration": "नमक को सिंक पर छिड़क दें अच्छे से।",
+   "caption_en": "Sprinkle salt well on the sink.",
+   "query": "pouring salt",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 3,
+   "dur": 1.99,
+   "narration": "अब आधे नींबू को उस पर रगड़िए।",
+   "caption_en": "Now rub half a lemon on it.",
+   "query": "squeezing lemon",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 4,
+   "dur": 2.91,
+   "narration": "नींबू का एसिड और नमक मिलकर गंदगी काटते हैं!",
+   "caption_en": "Lemon acid and salt remove grime together!",
+   "query": "sponge scrubbing",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 5,
+   "dur": 2.56,
+   "narration": "सारे दाग और मैल झटपट गायब हो जाते हैं।",
+   "caption_en": "All stains and dirt disappear instantly.",
+   "query": "running water",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 6,
+   "dur": 2.16,
+   "narration": "फिर पानी से धोकर इसे चमका लीजिए!",
+   "caption_en": "Then wash with water and make it shine!",
+   "query": "washing sink",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 7,
+   "dur": 3.66,
+   "narration": "क्या आप यह जानते थे? YES या NO में कमेंट करें!",
+   "caption_en": "Did you know this? Comment YES or NO!",
+   "query": "clean sink",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 8,
+   "dur": 4.5,
+   "narration": "MindFacto को सब्सक्राइब करें, कल: मलाईदार दूध उबलने से रोकने की ट्रिक!",
+   "caption_en": "Subscribe to MindFacto, tomorrow: milk boiling trick!",
+   "query": "shiny metal",
+   "alt": null,
+   "alt2": null
+  }
+ ]
+}
